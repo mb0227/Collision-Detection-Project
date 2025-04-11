@@ -1,0 +1,28 @@
+﻿  Shape.cpp
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(82,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(282,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(282,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(283,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(283,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(284,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(284,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(285,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(285,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(322,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(322,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+app.obj : error LNK2019: unresolved external symbol __imp_glClear referenced in function "public: virtual void __cdecl Application::display(void)" (?display@Application@@UEAAXXZ)
+app.obj : error LNK2019: unresolved external symbol __imp_glClearColor referenced in function "public: virtual void __cdecl Application::initGraphics(void)" (?initGraphics@Application@@UEAAXXZ)
+app.obj : error LNK2019: unresolved external symbol __imp_glLoadIdentity referenced in function "public: virtual void __cdecl Application::display(void)" (?display@Application@@UEAAXXZ)
+app.obj : error LNK2019: unresolved external symbol __imp_glMatrixMode referenced in function "public: virtual void __cdecl Application::display(void)" (?display@Application@@UEAAXXZ)
+app.obj : error LNK2019: unresolved external symbol __imp_glOrtho referenced in function "public: virtual void __cdecl Application::resize(int,int)" (?resize@Application@@UEAAXHH@Z)
+app.obj : error LNK2019: unresolved external symbol __imp_glViewport referenced in function "public: virtual void __cdecl Application::resize(int,int)" (?resize@Application@@UEAAXHH@Z)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glBegin referenced in function "public: virtual void __cdecl Triangle::draw(void)" (?draw@Triangle@@UEAAXXZ)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glColor3ub referenced in function "public: virtual void __cdecl Sphere::draw(void)" (?draw@Sphere@@UEAAXXZ)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glEnd referenced in function "public: virtual void __cdecl Triangle::draw(void)" (?draw@Triangle@@UEAAXXZ)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glPopMatrix referenced in function "public: virtual void __cdecl Sphere::draw(void)" (?draw@Sphere@@UEAAXXZ)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glPushMatrix referenced in function "public: virtual void __cdecl Sphere::draw(void)" (?draw@Sphere@@UEAAXXZ)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glTranslatef referenced in function "public: virtual void __cdecl Sphere::draw(void)" (?draw@Sphere@@UEAAXXZ)
+Shape.obj : error LNK2019: unresolved external symbol __imp_glVertex2f referenced in function "public: virtual void __cdecl Triangle::draw(void)" (?draw@Triangle@@UEAAXXZ)
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\lib\x64\glu32.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\lib\x64\opengl32.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\Users\bilal\Desktop\Projects\CollisionDetection\x64\Debug\CollisionDetection.exe : fatal error LNK1120: 13 unresolved externals

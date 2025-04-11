@@ -1,0 +1,20 @@
+﻿  app.cpp
+  main.cpp
+  Shape.cpp
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\main.cpp(26,19): warning C4244: 'argument': conversion from 'GLfloat' to 'unsigned int', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\main.cpp(35,41): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\main.cpp(35,16): warning C4244: 'argument': conversion from 'GLfloat' to 'unsigned int', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(82,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(282,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(282,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(283,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(283,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(284,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(284,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(285,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(285,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(322,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\bilal\Desktop\Projects\CollisionDetection\CollisionDetection\Shape.cpp(322,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Generating Code...
+  CollisionDetection.vcxproj -> C:\Users\bilal\Desktop\Projects\CollisionDetection\Debug\CollisionDetection.exe
+          1 file(s) copied.
